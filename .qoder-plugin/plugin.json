@@ -1,0 +1,20 @@
+{
+  "name": "game-score-director",
+  "version": "0.2.0",
+  "description": "游戏配乐导演插件：把游戏场景翻译成结构化氛围规格书，再由本地零依赖 MCP 服务合成分层 WAV。含技能、子代理、试听、斜杠命令、快照钩子与版本回退。",
+  "displayName": "游戏配乐导演",
+  "author": { "name": "29199" },
+  "keywords": ["game", "music", "bgm", "atmosphere", "score", "配乐", "氛围音乐", "mcp"],
+  "license": "MIT",
+  "skills": ["./skills/score-director"],
+  "agents": ["./agents/music-reviewer.md"],
+  "commands": {
+    "score": {
+      "source": "./commands/score.md",
+      "description": "为当前游戏场景定氛围、出配乐规格书并合成试听",
+      "argumentHint": "<场景描述>"
+    }
+  },
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./mcp.json"
+}

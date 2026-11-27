@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "score-director": {
+      "command": "python",
+      "args": ["${QODER_PLUGIN_ROOT}/bin/score_mcp.py"],
+      "env": {},
+      "description": "本地零依赖配乐合成服务：分层 WAV 生成、A/B/C 试听、写入游戏 manifest、版本快照。"
+    }
+  }
+}

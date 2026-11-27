@@ -1,0 +1,16 @@
+{
+  "description": "配乐配置改动后提醒存快照",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${QODER_PLUGIN_ROOT}/bin/hook_remind.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
