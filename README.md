@@ -25,11 +25,9 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/<owner>/game-score-director.git
-cd game-score-director
+git clone https://github.com/Demonskirito/qoder-game-score.git
+cd qoder-game-score
 ```
-
-把 `<owner>` 换成你的 GitHub 用户名或组织名。
 
 ### 2. 安装到 Qoder
 
